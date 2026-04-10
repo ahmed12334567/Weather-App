@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[url('public/Weather.jpg')] bg-cover bg-center bg-no-repeat bg-fixed min-h-screen w-full font-roboto text-white">
+    <main>
+        <div class="contariy">
+            <div class="city flex justify-center flex-col items-center pt-10">
+                <div class="temp-container">
+                    <p class="cityName text-center text-4xl">Loading...</p>
+                    <div class="inner-temp">
+                        <span class="cityTemp text-2xl">0°</span>
+                        <span class="separator text-2xl"> | </span>
+                        <p class="description inline text-2xl">Loading...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-[95%] md:w-[75%] lg:w-[60%] mx-auto mt-10 ">
+
+                
+                <div id="forecast-container"
+                class="flex justify-center relative gap-4 p-6 bg-black/20 backdrop-blur-xl rounded-[1.5rem] w-[90%] h-[230px] md:w-[75%] lg:w-[63%] mx-auto mt-7 border border-white/20 shadow-2xl">
+                </div>
+            </div>
+            <div class="week-container grid grid-cols-3 justify-items-center place-items-center md:grid-cols-5 lg:grid-cols-5 relative gap-4 p-4 bg-black/20 backdrop-blur-xl rounded-[1.5rem] w-[90%] md:w-[75%] lg:w-[53%] mx-auto mt-7 border border-white/20 shadow-2xl">
+            </div>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
